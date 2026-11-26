@@ -83,16 +83,6 @@ Ask the right question → Collect & clean data → Explore & analyze → Visual
 
 </div>
 
-# 📁 Featured Projects
-<!-- Replace these with your real projects -->
-| Project | What I did | Tools |
-|---|---|---|
-| 🔗 [Project name](https://github.com/bassemalyyy) | One line: the question, the analysis, and the result | Python, pandas, Matplotlib |
-| 🔗 [Project name](https://github.com/bassemalyyy) | One line: the question, the analysis, and the result | SQL, scikit-learn |
-| 🔗 [Project name](https://github.com/bassemalyyy) | One line: the question, the analysis, and the result | Python, Kaggle dataset |
-
-👉 More on my [GitHub repositories](https://github.com/bassemalyyy?tab=repositories) and [Kaggle notebooks](https://www.kaggle.com/bassemaly12).
-
 <div align="center">
 
 # 📊 GitHub Stats
