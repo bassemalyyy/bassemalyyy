@@ -5,7 +5,7 @@
 <h1 align="center">
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=700&height=70&duration=4000&lines=Hello!+👋;I'm+Bassem+M.+Aly+📊;Data+Analyst+%7C+Turning+Data+into+Decisions" />
 </h1>
-<h3 align="center">Data Analyst · Python · SQL · Machine Learning</h3>
+<h3 align="center">Data Analyst · Power BI · Excel · Python · SQL</h3>
 
 <!-- Introduction -->
 # 💫 About Me
